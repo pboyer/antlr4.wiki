@@ -6,8 +6,8 @@
 4. sign CLA https://github.com/antlr/antlr4/blob/master/contributors.txt
 5. delete this wiki page (oh my, I thought this was fork-private.)
 6. debate with upstream about final import path 
-  a. github.com/antlr/antlr4/runtime/Go/antlr
-  b. gibhub.com/antlr/antlr4-go or similar?
-  c. something else
-  d. one of above + remote import path lookup (that html meta tag thing)
+  * github.com/antlr/antlr4/runtime/Go/antlr
+  * gibhub.com/antlr/antlr4-go or similar?
+  * something else
+  * one of above + remote import path lookup (that html meta tag thing)
 7. change import path everywhere
