@@ -10,4 +10,4 @@
   * gibhub.com/antlr/antlr4-go or similar?
   * something else
   * one of above + remote import path lookup (that html meta tag thing)
-7. change import path everywhere
+7. change import path everywhere (grep pboyer)
