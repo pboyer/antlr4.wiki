@@ -11,3 +11,4 @@
   * something else
   * one of above + remote import path lookup (that html meta tag thing)
 7. change import path everywhere (grep pboyer)
+8. sync version: antlr4/tool/src/org/antlr/v4/codegen/target/GoTarget.java
