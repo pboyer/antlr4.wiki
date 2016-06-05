@@ -15,4 +15,4 @@
 7. change import path everywhere (grep pboyer)
 8. sync version
   * antlr4/tool/src/org/antlr/v4/codegen/target/GoTarget.java
-  * antlr4/tool/src/org/antlr/v4/codegen/target/GoTarget.java 
+  * runtime/Go/antlr/recognizer.go 
