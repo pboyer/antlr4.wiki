@@ -16,4 +16,4 @@
 8. sync version
   * tool/src/org/antlr/v4/codegen/target/GoTarget.java
   * runtime/Go/antlr/recognizer.go 
-9. revert changes to JavaScript tree (how?)
+9. revert changes to JavaScript tree (how? http://stackoverflow.com/a/10597229 ?)
